@@ -1,0 +1,48 @@
+! --- Base ---
+xterm*termName: xterm-256color
+xterm*scrollBar: false
+xterm*saveLines: 0
+xterm*internalBorder: 8
+
+! --- Fonts ---
+xterm*utf8: 1
+xterm*locale: true
+
+! --- Clipboard ---
+xterm*selectToClipboard: true
+xterm*metaSendsEscape: true
+xterm*altIsNotMeta: false
+xterm*VT100.Translations: #override \
+	Ctrl Shift <Key>C: copy-selection(CLIPBOARD) \n\
+	Ctrl Shift <Key>V: insert-selection(CLIPBOARD)
+
+! --- Colors ---
+xterm*background: #000000
+xterm*foreground: #ffffff
+xterm*cursorColor: #ffffff
+
+! Black
+xterm*color0: #000000
+xterm*color8: #555555
+! Red
+xterm*color1: #ff0000
+xterm*color9: #ff5555
+! Green
+xterm*color2: #00cc00
+xterm*color10: #00ff00
+! Yellow
+xterm*color3: #dddd00
+xterm*color11: #ffff00
+! Blue
+xterm*color4: #1e90ff
+xterm*color12: #55aaff
+! Magenta
+xterm*color5: #dd00dd
+xterm*color13: #ff55ff
+! Cyan
+xterm*color6: #00cccc
+xterm*color14: #00ffff
+! White
+xterm*color7: #cccccc
+xterm*color15: #ffffff
+
